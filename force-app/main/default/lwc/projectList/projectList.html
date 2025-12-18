@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Projects">
+        <div slot="actions">
+            <lightning-button variant="brand" label="Add Project" onclick={handleAddClick}></lightning-button>
+        </div>
+
+        <div class="projectlist">
+            <template if:true={projects}>
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                    <thead>
+                        <tr class="slds-text-title_caps">
+                            <th scope="col"><b>Name</b></th>
+                            <th scope="col"><b>Status</b></th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={projects} for:item="project">
+                            <tr key={project.Id} data-id={project.Id} onclick={handleSelect} class="slds-hint-parent">
+                                <td>{project.Name}</td>
+                                <td>{project.Status__c}</td>
+                                
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </template>
+            <template if:false={projects}>
+                <p class="slds-p-around_medium">No projects available</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

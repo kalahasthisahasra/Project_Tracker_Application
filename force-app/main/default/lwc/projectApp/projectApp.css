@@ -1,0 +1,26 @@
+.projecttracker{
+    background: #720098;
+    color: #faf9f9;
+    border: 10px solid rgb(185, 26, 216);
+    padding: 30px;
+    text-align: center;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;  /* make text big */
+}
+
+
+
+.project-card-body {
+    min-height: 35vh;
+    
+    color: white;
+    font-weight: 600;
+}
+
+.project-card-body h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}

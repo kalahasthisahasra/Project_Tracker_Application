@@ -1,0 +1,17 @@
+<template>
+    <template if:true={status}>
+        <div class="status-container">
+            <div class={statusClass}>
+                <span class="status-text">{status}</span>
+            </div>
+        </div>
+    </template>
+
+    <template if:false={status}>
+        <div class="status-container">
+            <div class="status-bar neutral">
+                <span class="status-text">Please select a project to see the status</span>
+            </div>
+        </div>
+    </template>
+</template>

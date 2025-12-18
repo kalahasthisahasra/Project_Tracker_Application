@@ -1,0 +1,12 @@
+.project-details {
+    border: 1px solid #1c1e20;
+    background-color: rgb(244, 220, 255);
+    border-radius: 5px;
+    
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-title{
+    font-weight: 500;
+    padding: 10px;
+}

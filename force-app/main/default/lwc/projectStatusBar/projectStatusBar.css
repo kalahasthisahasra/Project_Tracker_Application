@@ -1,0 +1,36 @@
+.status-container {
+    padding: 12px 0;
+}
+
+.status-bar {
+    height: 48px;
+    min-width: 200px;
+    border-radius: 12px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    
+    color: #ffffff;
+}
+
+.planned {
+    background-color: rgb(162, 6, 224);
+}
+
+.in-progress {
+    background-color: #da9900;
+}
+
+.completed {
+    background-color: #19b81c;
+}
+
+.neutral {
+    background-color: #c9c9c9;
+    color: #000;
+}

@@ -1,0 +1,57 @@
+<template>
+    <!-- Title 
+    <div class="projecttracker">
+        <strong>Project Tracker</strong>
+    </div>
+    -->
+
+    <!-- Status Bar -->
+    <div>
+        <c-project-status-bar></c-project-status-bar>
+    </div>
+
+    <div class="slds-grid slds-wrap project-app">
+        <!-- Project List -->
+        <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+            <c-project-list 
+                onprojectselect={handleProjectSelect} 
+                onaddproject={handleAddProject}>
+            </c-project-list>
+        </div>
+
+        <!-- Project Details -->
+        <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+            <lightning-card title="Project Details">
+                <div class="slds-p-around_medium">
+                    <template if:true={selectedProjectId}>
+                        <c-project-details project-id={selectedProjectId} oneditproject={handleEditProject}></c-project-details>
+                    </template>
+                    <template if:false={selectedProjectId}>
+                        <p>Select a project to view details.</p>
+                    </template>
+                </div>
+            </lightning-card>
+        </div>
+
+        <!-- Project Form Modal -->
+        <template if:true={isFormOpen}>
+            <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                    <header class="slds-modal__header">
+                        <h2 class="slds-text-heading_medium">{modalTitle}</h2>
+                    </header>
+
+                    <div class="slds-modal__content slds-p-around_medium">
+                        <c-project-form selected-project-record={selectedProjectRecordForEdit}
+                            onprojectchange={handleProjectChange} 
+                            oncloseform={closeForm}>
+                        </c-project-form>
+
+                    </div>
+
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+    </div>
+</template>

@@ -1,0 +1,29 @@
+/* Container for project list */
+.projectlist {
+    background-color: rgb(244, 220, 255); /* White card */
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    max-height: 300px;
+    overflow: scroll;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Project buttons */
+.project-list button {
+    width: 100%;
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid #d8dde6;
+    border-radius: 0.25rem;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+
+
+.project-list button:hover {
+    background-color: #f0f4f8;
+}

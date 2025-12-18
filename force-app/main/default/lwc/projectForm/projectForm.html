@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="Project Details">
+        <div class="slds-p-around_small">
+            <lightning-input name="projectName" label="Project Name" required message-when-value-missing="Project Name is required" value={projectName} onchange={handleInputChange} pattern="[A-Za-z0-9 ]+">
+            </lightning-input>
+
+            <lightning-combobox name="status" label="Status" required value={status} options={statusOptions}
+                onchange={handleInputChange}></lightning-combobox>
+                
+                <lightning-combobox
+                name="owner"
+                label="Owner"
+                value={owner}
+                required
+                placeholder="Select Owner"
+                options={ownerOptions}
+                onchange={handleInputChange}>
+                
+                </lightning-combobox>
+
+            <!-- <lightning-input name="ownerName" label="Owner Name" value={ownerName} onchange={handleInputChange}>
+            </lightning-input> -->
+
+            <lightning-input name="startDate" label="Start Date" type="date" required value={startDate}
+                onchange={handleInputChange}></lightning-input>
+
+            <lightning-input name="endDate" label="End Date" type="date" required value={endDate} min={startDate} onchange={handleInputChange}>
+            </lightning-input>
+
+            <lightning-textarea name="description" label="Description" value={description} onchange={handleInputChange}>
+            </lightning-textarea>
+
+            <div slot="footer" class="slds-grid slds-grid_align-end slds-p-around_small">
+                <lightning-button variant="neutral" label="Cancel" onclick={handleClose} class="slds-m-right_small"></lightning-button>
+                <lightning-button variant="brand" label="Save" onclick={handleSave} disabled={isSaveDisabled}></lightning-button>
+            </div>
+        </div>        
+    </lightning-card>
+</template>
